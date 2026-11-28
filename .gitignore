@@ -1,0 +1,28 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# 训练产物
+runs/
+weights/
+*.pt
+*.onnx
+*.engine
+
+# 数据（保留说明文档，忽略实际数据文件）
+datasets/*
+!datasets/README.md
+data/images/
+data/labels/
+*.jpg
+*.png
+!docs/**/*.png
+
+# 系统
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
